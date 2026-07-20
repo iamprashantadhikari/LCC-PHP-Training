@@ -1,0 +1,59 @@
+variable
+print
+datatypes
+conditions
+array
+loops
+functions
+oop
+
+
+Form Handling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Problem 1
+
+Every page starts with
+
+Problem 2
+
+Database code everywhere
+
+Problem 3
+
+HTML and PHP mixed together
+
+Problem 4
+
+URLs - "Looks professional?"
+
+FRAMEWORK
+-process
+-mvc
