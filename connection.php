@@ -3,7 +3,7 @@
 $server = "localhost";
 $user = "root";
 $password = "";
-$dbname = "second_db";
+$dbname = "first_db";
 
 $conn = mysqli_connect($server, $user, $password, $dbname);
 
